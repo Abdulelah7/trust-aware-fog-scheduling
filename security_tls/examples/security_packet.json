@@ -1,0 +1,9 @@
+{
+  "packet_id": "example-001",
+  "node_id": "fog-01",
+  "event_type": "TASK_RESULT",
+  "outcome": "SUCCESS",
+  "evidence_ref": "offchain://task/example",
+  "timestamp": 0,
+  "digest_sha512": "<generated at runtime>"
+}
