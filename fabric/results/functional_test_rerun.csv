@@ -1,0 +1,12 @@
+test,result_code,committed,trust_before,trust_after,epoch_before,epoch_after,excluded_after
+valid_update_low_evidence,VALID,true,0.6,0.45899999999999996,0,1,false
+valid_update_low_evidence_2,VALID,true,0.45899999999999996,0.3393,1,2,true
+replayed_epoch,ENDORSE_REJECTED,false,0.3393,0.3393,2,2,true
+unauthorized_org2_identity,ENDORSE_REJECTED,false,0.3393,0.3393,2,2,true
+evidence_out_of_range,ENDORSE_REJECTED,false,0.3393,0.3393,2,2,true
+endorsed_by_org1_only_policy_violation,ENDORSEMENT_POLICY_FAILURE,false,0.3393,0.3393,2,2,true
+concurrent_A,VALID,true,0.3393,0.53751,2,3,false
+concurrent_B_same_read_version,MVCC_READ_CONFLICT,false,0.3393,0.53751,2,3,false
+good_evidence_1,VALID,true,0.53751,0.6762570000000001,3,4,false
+good_evidence_2,VALID,true,0.6762570000000001,0.7733799000000001,4,5,false
+good_evidence_3,VALID,true,0.7733799000000001,0.84136593,5,6,false

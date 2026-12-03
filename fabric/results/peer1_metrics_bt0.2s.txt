@@ -1,0 +1,656 @@
+# HELP chaincode_launch_duration The time to launch a chaincode.
+# TYPE chaincode_launch_duration histogram
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="0.005"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="0.01"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="0.025"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="0.05"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="0.1"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="0.25"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="0.5"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="1"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="2.5"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="5"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="10"} 1
+chaincode_launch_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true",le="+Inf"} 1
+chaincode_launch_duration_sum{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true"} 0.002737543
+chaincode_launch_duration_count{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",success="true"} 1
+# HELP chaincode_shim_request_duration The time to complete chaincode shim requests.
+# TYPE chaincode_shim_request_duration histogram
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="0.005"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="0.01"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="0.025"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="0.05"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="0.1"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="0.25"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="0.5"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="1"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="2.5"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="5"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="10"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH",le="+Inf"} 8
+chaincode_shim_request_duration_sum{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH"} 0.00016785499999999998
+chaincode_shim_request_duration_count{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH"} 8
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="0.005"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="0.01"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="0.025"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="0.05"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="0.1"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="0.25"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="0.5"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="1"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="2.5"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="5"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="10"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE",le="+Inf"} 6
+chaincode_shim_request_duration_sum{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE"} 9.051699999999999e-05
+chaincode_shim_request_duration_count{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE"} 6
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="0.005"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="0.01"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="0.025"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="0.05"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="0.1"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="0.25"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="0.5"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="1"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="2.5"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="5"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="10"} 11
+chaincode_shim_request_duration_bucket{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE",le="+Inf"} 11
+chaincode_shim_request_duration_sum{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE"} 5.0403000000000005e-05
+chaincode_shim_request_duration_count{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE"} 11
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="0.005"} 22870
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="0.01"} 22873
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="0.025"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="0.05"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="0.1"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="0.25"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="0.5"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="1"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="2.5"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="5"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="10"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE",le="+Inf"} 22876
+chaincode_shim_request_duration_sum{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE"} 0.7058756599999977
+chaincode_shim_request_duration_count{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE"} 22876
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="0.005"} 21492
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="0.01"} 21492
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="0.025"} 21493
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="0.05"} 21494
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="0.1"} 21494
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="0.25"} 21494
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="0.5"} 21494
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="1"} 21494
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="2.5"} 21494
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="5"} 21494
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="10"} 21494
+chaincode_shim_request_duration_bucket{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE",le="+Inf"} 21494
+chaincode_shim_request_duration_sum{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE"} 0.42039318600000153
+chaincode_shim_request_duration_count{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE"} 21494
+# HELP chaincode_shim_requests_completed The number of chaincode shim requests completed.
+# TYPE chaincode_shim_requests_completed counter
+chaincode_shim_requests_completed{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_PRIVATE_DATA_HASH"} 8
+chaincode_shim_requests_completed{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="GET_STATE"} 6
+chaincode_shim_requests_completed{chaincode="_lifecycle.syscc",channel="fogchannel",success="true",type="PUT_STATE"} 11
+chaincode_shim_requests_completed{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="GET_STATE"} 22876
+chaincode_shim_requests_completed{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",success="true",type="PUT_STATE"} 21494
+# HELP chaincode_shim_requests_received The number of chaincode shim requests received.
+# TYPE chaincode_shim_requests_received counter
+chaincode_shim_requests_received{chaincode="_lifecycle.syscc",channel="fogchannel",type="GET_PRIVATE_DATA_HASH"} 8
+chaincode_shim_requests_received{chaincode="_lifecycle.syscc",channel="fogchannel",type="GET_STATE"} 6
+chaincode_shim_requests_received{chaincode="_lifecycle.syscc",channel="fogchannel",type="PUT_STATE"} 11
+chaincode_shim_requests_received{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",type="GET_STATE"} 22876
+chaincode_shim_requests_received{chaincode="trust_1.0:0d3f1e643d442330ae1d49dc8e162c4adff4e0ff8426a75a5b62c4b7fffc6b7d",channel="fogchannel",type="PUT_STATE"} 21494
+# HELP deliver_blocks_sent The number of blocks sent by the deliver service.
+# TYPE deliver_blocks_sent counter
+deliver_blocks_sent{channel="fogchannel",data_type="filtered_block",filtered="true"} 6
+# HELP deliver_requests_completed The number of deliver requests that have been completed.
+# TYPE deliver_requests_completed counter
+deliver_requests_completed{channel="fogchannel",data_type="filtered_block",filtered="true",success="false"} 3
+# HELP deliver_requests_received The number of deliver requests that have been received.
+# TYPE deliver_requests_received counter
+deliver_requests_received{channel="fogchannel",data_type="filtered_block",filtered="true"} 3
+# HELP deliver_streams_closed The number of GRPC streams that have been closed for the deliver service.
+# TYPE deliver_streams_closed counter
+deliver_streams_closed 3
+# HELP deliver_streams_opened The number of GRPC streams that have been opened for the deliver service.
+# TYPE deliver_streams_opened counter
+deliver_streams_opened 3
+# HELP endorser_proposal_duration The time to complete a proposal.
+# TYPE endorser_proposal_duration histogram
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="0.005"} 0
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="0.01"} 0
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="0.025"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="0.05"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="0.1"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="0.25"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="0.5"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="1"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="2.5"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="5"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="10"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="",success="true",le="+Inf"} 1
+endorser_proposal_duration_sum{chaincode="_lifecycle",channel="",success="true"} 0.013784882
+endorser_proposal_duration_count{chaincode="_lifecycle",channel="",success="true"} 1
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="0.005"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="0.01"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="0.025"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="0.05"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="0.1"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="0.25"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="0.5"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="1"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="2.5"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="5"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="10"} 2
+endorser_proposal_duration_bucket{chaincode="_lifecycle",channel="fogchannel",success="true",le="+Inf"} 2
+endorser_proposal_duration_sum{chaincode="_lifecycle",channel="fogchannel",success="true"} 0.003986313
+endorser_proposal_duration_count{chaincode="_lifecycle",channel="fogchannel",success="true"} 2
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="0.005"} 0
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="0.01"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="0.025"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="0.05"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="0.1"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="0.25"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="0.5"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="1"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="2.5"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="5"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="10"} 1
+endorser_proposal_duration_bucket{chaincode="cscc",channel="",success="true",le="+Inf"} 1
+endorser_proposal_duration_sum{chaincode="cscc",channel="",success="true"} 0.009920843
+endorser_proposal_duration_count{chaincode="cscc",channel="",success="true"} 1
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="0.005"} 14973
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="0.01"} 18222
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="0.025"} 21042
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="0.05"} 21559
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="0.1"} 21565
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="0.25"} 21565
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="0.5"} 21565
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="1"} 21565
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="2.5"} 21565
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="5"} 21565
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="10"} 21565
+endorser_proposal_duration_bucket{chaincode="trust",channel="fogchannel",success="true",le="+Inf"} 21565
+endorser_proposal_duration_sum{chaincode="trust",channel="fogchannel",success="true"} 111.48204939000001
+endorser_proposal_duration_count{chaincode="trust",channel="fogchannel",success="true"} 21565
+# HELP endorser_proposals_received The number of proposals received.
+# TYPE endorser_proposals_received counter
+endorser_proposals_received 21569
+# HELP endorser_successful_proposals The number of successful proposals.
+# TYPE endorser_successful_proposals counter
+endorser_successful_proposals 21569
+# HELP fabric_version The active version of Fabric.
+# TYPE fabric_version gauge
+fabric_version{version="v2.5.12"} 1
+# HELP go_gc_duration_seconds A summary of the wall-time pause (stop-the-world) duration in garbage collection cycles.
+# TYPE go_gc_duration_seconds summary
+go_gc_duration_seconds{quantile="0"} 1.7415e-05
+go_gc_duration_seconds{quantile="0.25"} 7.2359e-05
+go_gc_duration_seconds{quantile="0.5"} 0.000181611
+go_gc_duration_seconds{quantile="0.75"} 0.000733023
+go_gc_duration_seconds{quantile="1"} 0.008173325
+go_gc_duration_seconds_sum 0.156858617
+go_gc_duration_seconds_count 201
+# HELP go_gc_gogc_percent Heap size target percentage configured by the user, otherwise 100. This value is set by the GOGC environment variable, and the runtime/debug.SetGCPercent function. Sourced from /gc/gogc:percent
+# TYPE go_gc_gogc_percent gauge
+go_gc_gogc_percent 100
+# HELP go_gc_gomemlimit_bytes Go runtime memory limit configured by the user, otherwise math.MaxInt64. This value is set by the GOMEMLIMIT environment variable, and the runtime/debug.SetMemoryLimit function. Sourced from /gc/gomemlimit:bytes
+# TYPE go_gc_gomemlimit_bytes gauge
+go_gc_gomemlimit_bytes 9.223372036854776e+18
+# HELP go_goroutines Number of goroutines that currently exist.
+# TYPE go_goroutines gauge
+go_goroutines 169
+# HELP go_info Information about the Go environment.
+# TYPE go_info gauge
+go_info{version="go1.23.5"} 1
+# HELP go_memstats_alloc_bytes Number of bytes allocated in heap and currently in use. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_alloc_bytes gauge
+go_memstats_alloc_bytes 7.3703792e+07
+# HELP go_memstats_alloc_bytes_total Total number of bytes allocated in heap until now, even if released already. Equals to /gc/heap/allocs:bytes.
+# TYPE go_memstats_alloc_bytes_total counter
+go_memstats_alloc_bytes_total 1.050235844e+10
+# HELP go_memstats_buck_hash_sys_bytes Number of bytes used by the profiling bucket hash table. Equals to /memory/classes/profiling/buckets:bytes.
+# TYPE go_memstats_buck_hash_sys_bytes gauge
+go_memstats_buck_hash_sys_bytes 2.26869e+06
+# HELP go_memstats_frees_total Total number of heap objects frees. Equals to /gc/heap/frees:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_frees_total counter
+go_memstats_frees_total 8.6759934e+07
+# HELP go_memstats_gc_sys_bytes Number of bytes used for garbage collection system metadata. Equals to /memory/classes/metadata/other:bytes.
+# TYPE go_memstats_gc_sys_bytes gauge
+go_memstats_gc_sys_bytes 4.647032e+06
+# HELP go_memstats_heap_alloc_bytes Number of heap bytes allocated and currently in use, same as go_memstats_alloc_bytes. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_heap_alloc_bytes gauge
+go_memstats_heap_alloc_bytes 7.3703792e+07
+# HELP go_memstats_heap_idle_bytes Number of heap bytes waiting to be used. Equals to /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_idle_bytes gauge
+go_memstats_heap_idle_bytes 6.0219392e+07
+# HELP go_memstats_heap_inuse_bytes Number of heap bytes that are in use. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes
+# TYPE go_memstats_heap_inuse_bytes gauge
+go_memstats_heap_inuse_bytes 8.1010688e+07
+# HELP go_memstats_heap_objects Number of currently allocated objects. Equals to /gc/heap/objects:objects.
+# TYPE go_memstats_heap_objects gauge
+go_memstats_heap_objects 157164
+# HELP go_memstats_heap_released_bytes Number of heap bytes released to OS. Equals to /memory/classes/heap/released:bytes.
+# TYPE go_memstats_heap_released_bytes gauge
+go_memstats_heap_released_bytes 1.593344e+07
+# HELP go_memstats_heap_sys_bytes Number of heap bytes obtained from system. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes + /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_sys_bytes gauge
+go_memstats_heap_sys_bytes 1.4123008e+08
+# HELP go_memstats_last_gc_time_seconds Number of seconds since 1970 of last garbage collection.
+# TYPE go_memstats_last_gc_time_seconds gauge
+go_memstats_last_gc_time_seconds 1.796116978420596e+09
+# HELP go_memstats_mallocs_total Total number of heap objects allocated, both live and gc-ed. Semantically a counter version for go_memstats_heap_objects gauge. Equals to /gc/heap/allocs:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_mallocs_total counter
+go_memstats_mallocs_total 8.6917098e+07
+# HELP go_memstats_mcache_inuse_bytes Number of bytes in use by mcache structures. Equals to /memory/classes/metadata/mcache/inuse:bytes.
+# TYPE go_memstats_mcache_inuse_bytes gauge
+go_memstats_mcache_inuse_bytes 2400
+# HELP go_memstats_mcache_sys_bytes Number of bytes used for mcache structures obtained from system. Equals to /memory/classes/metadata/mcache/inuse:bytes + /memory/classes/metadata/mcache/free:bytes.
+# TYPE go_memstats_mcache_sys_bytes gauge
+go_memstats_mcache_sys_bytes 15600
+# HELP go_memstats_mspan_inuse_bytes Number of bytes in use by mspan structures. Equals to /memory/classes/metadata/mspan/inuse:bytes.
+# TYPE go_memstats_mspan_inuse_bytes gauge
+go_memstats_mspan_inuse_bytes 496320
+# HELP go_memstats_mspan_sys_bytes Number of bytes used for mspan structures obtained from system. Equals to /memory/classes/metadata/mspan/inuse:bytes + /memory/classes/metadata/mspan/free:bytes.
+# TYPE go_memstats_mspan_sys_bytes gauge
+go_memstats_mspan_sys_bytes 1.37088e+06
+# HELP go_memstats_next_gc_bytes Number of heap bytes when next garbage collection will take place. Equals to /gc/heap/goal:bytes.
+# TYPE go_memstats_next_gc_bytes gauge
+go_memstats_next_gc_bytes 1.17617184e+08
+# HELP go_memstats_other_sys_bytes Number of bytes used for other system allocations. Equals to /memory/classes/other:bytes.
+# TYPE go_memstats_other_sys_bytes gauge
+go_memstats_other_sys_bytes 671406
+# HELP go_memstats_stack_inuse_bytes Number of bytes obtained from system for stack allocator in non-CGO environments. Equals to /memory/classes/heap/stacks:bytes.
+# TYPE go_memstats_stack_inuse_bytes gauge
+go_memstats_stack_inuse_bytes 1.376256e+06
+# HELP go_memstats_stack_sys_bytes Number of bytes obtained from system for stack allocator. Equals to /memory/classes/heap/stacks:bytes + /memory/classes/os-stacks:bytes.
+# TYPE go_memstats_stack_sys_bytes gauge
+go_memstats_stack_sys_bytes 1.376256e+06
+# HELP go_memstats_sys_bytes Number of bytes obtained from system. Equals to /memory/classes/total:byte.
+# TYPE go_memstats_sys_bytes gauge
+go_memstats_sys_bytes 1.51579944e+08
+# HELP go_sched_gomaxprocs_threads The current runtime.GOMAXPROCS setting, or the number of operating system threads that can execute user-level Go code simultaneously. Sourced from /sched/gomaxprocs:threads
+# TYPE go_sched_gomaxprocs_threads gauge
+go_sched_gomaxprocs_threads 2
+# HELP go_threads Number of OS threads created.
+# TYPE go_threads gauge
+go_threads 11
+# HELP gossip_comm_messages_received Number of messages received
+# TYPE gossip_comm_messages_received counter
+gossip_comm_messages_received 478
+# HELP gossip_comm_messages_sent Number of messages sent
+# TYPE gossip_comm_messages_sent counter
+gossip_comm_messages_sent 478
+# HELP gossip_membership_total_peers_known Total known peers
+# TYPE gossip_membership_total_peers_known gauge
+gossip_membership_total_peers_known{channel="fogchannel"} 1
+# HELP gossip_payload_buffer_size Size of the payload buffer
+# TYPE gossip_payload_buffer_size gauge
+gossip_payload_buffer_size{channel="fogchannel"} 0
+# HELP gossip_privdata_commit_block_duration Time it takes to commit private data and the corresponding block (in seconds)
+# TYPE gossip_privdata_commit_block_duration histogram
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="0.005"} 528
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="0.01"} 739
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="0.025"} 935
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="0.05"} 956
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="0.1"} 956
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="0.25"} 956
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="0.5"} 956
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="1"} 956
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="2.5"} 956
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="5"} 956
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="10"} 956
+gossip_privdata_commit_block_duration_bucket{channel="fogchannel",le="+Inf"} 956
+gossip_privdata_commit_block_duration_sum{channel="fogchannel"} 6.634610264000003
+gossip_privdata_commit_block_duration_count{channel="fogchannel"} 956
+# HELP gossip_privdata_list_missing_duration Time it takes to list the missing private data (in seconds)
+# TYPE gossip_privdata_list_missing_duration histogram
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="0.005"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="0.01"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="0.025"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="0.05"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="0.1"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="0.25"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="0.5"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="1"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="2.5"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="5"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="10"} 956
+gossip_privdata_list_missing_duration_bucket{channel="fogchannel",le="+Inf"} 956
+gossip_privdata_list_missing_duration_sum{channel="fogchannel"} 0.007859185
+gossip_privdata_list_missing_duration_count{channel="fogchannel"} 956
+# HELP gossip_privdata_purge_duration Time it takes to purge private data (in seconds)
+# TYPE gossip_privdata_purge_duration histogram
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="0.005"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="0.01"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="0.025"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="0.05"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="0.1"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="0.25"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="0.5"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="1"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="2.5"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="5"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="10"} 956
+gossip_privdata_purge_duration_bucket{channel="fogchannel",le="+Inf"} 956
+gossip_privdata_purge_duration_sum{channel="fogchannel"} 0.0017819820000000005
+gossip_privdata_purge_duration_count{channel="fogchannel"} 956
+# HELP gossip_privdata_reconciliation_duration Time it takes for reconciliation to complete (in seconds)
+# TYPE gossip_privdata_reconciliation_duration histogram
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="0.005"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="0.01"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="0.025"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="0.05"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="0.1"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="0.25"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="0.5"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="1"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="2.5"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="5"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="10"} 4
+gossip_privdata_reconciliation_duration_bucket{channel="fogchannel",le="+Inf"} 4
+gossip_privdata_reconciliation_duration_sum{channel="fogchannel"} 8.155099999999999e-05
+gossip_privdata_reconciliation_duration_count{channel="fogchannel"} 4
+# HELP gossip_privdata_validation_duration Time it takes to validate a block (in seconds)
+# TYPE gossip_privdata_validation_duration histogram
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="0.005"} 290
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="0.01"} 514
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="0.025"} 689
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="0.05"} 868
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="0.1"} 955
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="0.25"} 956
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="0.5"} 956
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="1"} 956
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="2.5"} 956
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="5"} 956
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="10"} 956
+gossip_privdata_validation_duration_bucket{channel="fogchannel",le="+Inf"} 956
+gossip_privdata_validation_duration_sum{channel="fogchannel"} 16.848089907000002
+gossip_privdata_validation_duration_count{channel="fogchannel"} 956
+# HELP gossip_state_commit_duration Time it takes to commit a block in seconds
+# TYPE gossip_state_commit_duration histogram
+gossip_state_commit_duration_bucket{channel="fogchannel",le="0.005"} 111
+gossip_state_commit_duration_bucket{channel="fogchannel",le="0.01"} 380
+gossip_state_commit_duration_bucket{channel="fogchannel",le="0.025"} 648
+gossip_state_commit_duration_bucket{channel="fogchannel",le="0.05"} 783
+gossip_state_commit_duration_bucket{channel="fogchannel",le="0.1"} 944
+gossip_state_commit_duration_bucket{channel="fogchannel",le="0.25"} 956
+gossip_state_commit_duration_bucket{channel="fogchannel",le="0.5"} 956
+gossip_state_commit_duration_bucket{channel="fogchannel",le="1"} 956
+gossip_state_commit_duration_bucket{channel="fogchannel",le="2.5"} 956
+gossip_state_commit_duration_bucket{channel="fogchannel",le="5"} 956
+gossip_state_commit_duration_bucket{channel="fogchannel",le="10"} 956
+gossip_state_commit_duration_bucket{channel="fogchannel",le="+Inf"} 956
+gossip_state_commit_duration_sum{channel="fogchannel"} 24.371867753999993
+gossip_state_commit_duration_count{channel="fogchannel"} 956
+# HELP gossip_state_height Current ledger height
+# TYPE gossip_state_height gauge
+gossip_state_height{channel="fogchannel"} 957
+# HELP grpc_comm_conn_closed gRPC connections closed. Open minus closed is the active number of connections.
+# TYPE grpc_comm_conn_closed counter
+grpc_comm_conn_closed 39
+# HELP grpc_comm_conn_opened gRPC connections opened. Open minus closed is the active number of connections.
+# TYPE grpc_comm_conn_opened counter
+grpc_comm_conn_opened 40
+# HELP grpc_server_stream_messages_received The number of stream messages received.
+# TYPE grpc_server_stream_messages_received counter
+grpc_server_stream_messages_received{method="DeliverFiltered",service="protos_Deliver"} 3
+grpc_server_stream_messages_received{method="GossipStream",service="gossip_Gossip"} 480
+# HELP grpc_server_stream_messages_sent The number of stream messages sent.
+# TYPE grpc_server_stream_messages_sent counter
+grpc_server_stream_messages_sent{method="DeliverFiltered",service="protos_Deliver"} 6
+grpc_server_stream_messages_sent{method="GossipStream",service="gossip_Gossip"} 480
+# HELP grpc_server_stream_request_duration The time to complete a stream request.
+# TYPE grpc_server_stream_request_duration histogram
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="0.005"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="0.01"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="0.025"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="0.05"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="0.1"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="0.25"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="0.5"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="1"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="2.5"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="5"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="10"} 1
+grpc_server_stream_request_duration_bucket{code="OK",method="GossipStream",service="gossip_Gossip",le="+Inf"} 1
+grpc_server_stream_request_duration_sum{code="OK",method="GossipStream",service="gossip_Gossip"} 0.000529676
+grpc_server_stream_request_duration_count{code="OK",method="GossipStream",service="gossip_Gossip"} 1
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="0.005"} 0
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="0.01"} 0
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="0.025"} 0
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="0.05"} 0
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="0.1"} 0
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="0.25"} 3
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="0.5"} 3
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="1"} 3
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="2.5"} 3
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="5"} 3
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="10"} 3
+grpc_server_stream_request_duration_bucket{code="Unknown",method="DeliverFiltered",service="protos_Deliver",le="+Inf"} 3
+grpc_server_stream_request_duration_sum{code="Unknown",method="DeliverFiltered",service="protos_Deliver"} 0.6431793290000001
+grpc_server_stream_request_duration_count{code="Unknown",method="DeliverFiltered",service="protos_Deliver"} 3
+# HELP grpc_server_stream_requests_completed The number of stream requests completed.
+# TYPE grpc_server_stream_requests_completed counter
+grpc_server_stream_requests_completed{code="OK",method="GossipStream",service="gossip_Gossip"} 1
+grpc_server_stream_requests_completed{code="Unknown",method="DeliverFiltered",service="protos_Deliver"} 3
+# HELP grpc_server_stream_requests_received The number of stream requests received.
+# TYPE grpc_server_stream_requests_received counter
+grpc_server_stream_requests_received{method="DeliverFiltered",service="protos_Deliver"} 3
+grpc_server_stream_requests_received{method="GossipStream",service="gossip_Gossip"} 2
+# HELP grpc_server_unary_request_duration The time to complete a unary request.
+# TYPE grpc_server_unary_request_duration histogram
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="0.005"} 0
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="0.01"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="0.025"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="0.05"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="0.1"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="0.25"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="0.5"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="1"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="2.5"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="5"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="10"} 2
+grpc_server_unary_request_duration_bucket{code="Aborted",method="Endorse",service="gateway_Gateway",le="+Inf"} 2
+grpc_server_unary_request_duration_sum{code="Aborted",method="Endorse",service="gateway_Gateway"} 0.015058251000000002
+grpc_server_unary_request_duration_count{code="Aborted",method="Endorse",service="gateway_Gateway"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="0.005"} 0
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="0.01"} 28
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="0.025"} 220
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="0.05"} 685
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="0.1"} 3453
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="0.25"} 20218
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="0.5"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="1"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="2.5"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="5"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="10"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="CommitStatus",service="gateway_Gateway",le="+Inf"} 21481
+grpc_server_unary_request_duration_sum{code="OK",method="CommitStatus",service="gateway_Gateway"} 3508.548687172984
+grpc_server_unary_request_duration_count{code="OK",method="CommitStatus",service="gateway_Gateway"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="0.005"} 9685
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="0.01"} 13134
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="0.025"} 18309
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="0.05"} 21094
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="0.1"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="0.25"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="0.5"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="1"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="2.5"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="5"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="10"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Endorse",service="gateway_Gateway",le="+Inf"} 21481
+grpc_server_unary_request_duration_sum{code="OK",method="Endorse",service="gateway_Gateway"} 259.187098262001
+grpc_server_unary_request_duration_count{code="OK",method="Endorse",service="gateway_Gateway"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="0.005"} 65
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="0.01"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="0.025"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="0.05"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="0.1"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="0.25"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="0.5"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="1"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="2.5"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="5"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="10"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Evaluate",service="gateway_Gateway",le="+Inf"} 70
+grpc_server_unary_request_duration_sum{code="OK",method="Evaluate",service="gateway_Gateway"} 0.130790855
+grpc_server_unary_request_duration_count{code="OK",method="Evaluate",service="gateway_Gateway"} 70
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="0.005"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="0.01"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="0.025"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="0.05"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="0.1"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="0.25"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="0.5"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="1"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="2.5"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="5"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="10"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="Ping",service="gossip_Gossip",le="+Inf"} 2
+grpc_server_unary_request_duration_sum{code="OK",method="Ping",service="gossip_Gossip"} 0.000369879
+grpc_server_unary_request_duration_count{code="OK",method="Ping",service="gossip_Gossip"} 2
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="0.005"} 14
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="0.01"} 14
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="0.025"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="0.05"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="0.1"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="0.25"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="0.5"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="1"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="2.5"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="5"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="10"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="ProcessProposal",service="protos_Endorser",le="+Inf"} 16
+grpc_server_unary_request_duration_sum{code="OK",method="ProcessProposal",service="protos_Endorser"} 0.05187633500000001
+grpc_server_unary_request_duration_count{code="OK",method="ProcessProposal",service="protos_Endorser"} 16
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="0.005"} 19116
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="0.01"} 21019
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="0.025"} 21478
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="0.05"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="0.1"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="0.25"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="0.5"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="1"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="2.5"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="5"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="10"} 21481
+grpc_server_unary_request_duration_bucket{code="OK",method="Submit",service="gateway_Gateway",le="+Inf"} 21481
+grpc_server_unary_request_duration_sum{code="OK",method="Submit",service="gateway_Gateway"} 49.93601699699965
+grpc_server_unary_request_duration_count{code="OK",method="Submit",service="gateway_Gateway"} 21481
+# HELP grpc_server_unary_requests_completed The number of unary requests completed.
+# TYPE grpc_server_unary_requests_completed counter
+grpc_server_unary_requests_completed{code="Aborted",method="Endorse",service="gateway_Gateway"} 2
+grpc_server_unary_requests_completed{code="OK",method="CommitStatus",service="gateway_Gateway"} 21481
+grpc_server_unary_requests_completed{code="OK",method="Endorse",service="gateway_Gateway"} 21481
+grpc_server_unary_requests_completed{code="OK",method="Evaluate",service="gateway_Gateway"} 70
+grpc_server_unary_requests_completed{code="OK",method="Ping",service="gossip_Gossip"} 2
+grpc_server_unary_requests_completed{code="OK",method="ProcessProposal",service="protos_Endorser"} 16
+grpc_server_unary_requests_completed{code="OK",method="Submit",service="gateway_Gateway"} 21481
+# HELP grpc_server_unary_requests_received The number of unary requests received.
+# TYPE grpc_server_unary_requests_received counter
+grpc_server_unary_requests_received{method="CommitStatus",service="gateway_Gateway"} 21481
+grpc_server_unary_requests_received{method="Endorse",service="gateway_Gateway"} 21483
+grpc_server_unary_requests_received{method="Evaluate",service="gateway_Gateway"} 70
+grpc_server_unary_requests_received{method="Ping",service="gossip_Gossip"} 2
+grpc_server_unary_requests_received{method="ProcessProposal",service="protos_Endorser"} 16
+grpc_server_unary_requests_received{method="Submit",service="gateway_Gateway"} 21481
+# HELP ledger_block_processing_time Time taken in seconds for ledger block processing.
+# TYPE ledger_block_processing_time histogram
+ledger_block_processing_time_bucket{channel="fogchannel",le="0.005"} 937
+ledger_block_processing_time_bucket{channel="fogchannel",le="0.01"} 956
+ledger_block_processing_time_bucket{channel="fogchannel",le="0.015"} 957
+ledger_block_processing_time_bucket{channel="fogchannel",le="0.05"} 957
+ledger_block_processing_time_bucket{channel="fogchannel",le="0.1"} 957
+ledger_block_processing_time_bucket{channel="fogchannel",le="1"} 957
+ledger_block_processing_time_bucket{channel="fogchannel",le="10"} 957
+ledger_block_processing_time_bucket{channel="fogchannel",le="+Inf"} 957
+ledger_block_processing_time_sum{channel="fogchannel"} 0.8774974439999993
+ledger_block_processing_time_count{channel="fogchannel"} 957
+# HELP ledger_blockchain_height Height of the chain in blocks.
+# TYPE ledger_blockchain_height gauge
+ledger_blockchain_height{channel="fogchannel"} 957
+# HELP ledger_blockstorage_and_pvtdata_commit_time Time taken in seconds for committing the block and private data to storage.
+# TYPE ledger_blockstorage_and_pvtdata_commit_time histogram
+ledger_blockstorage_and_pvtdata_commit_time_bucket{channel="fogchannel",le="0.005"} 838
+ledger_blockstorage_and_pvtdata_commit_time_bucket{channel="fogchannel",le="0.01"} 935
+ledger_blockstorage_and_pvtdata_commit_time_bucket{channel="fogchannel",le="0.015"} 952
+ledger_blockstorage_and_pvtdata_commit_time_bucket{channel="fogchannel",le="0.05"} 957
+ledger_blockstorage_and_pvtdata_commit_time_bucket{channel="fogchannel",le="0.1"} 957
+ledger_blockstorage_and_pvtdata_commit_time_bucket{channel="fogchannel",le="1"} 957
+ledger_blockstorage_and_pvtdata_commit_time_bucket{channel="fogchannel",le="10"} 957
+ledger_blockstorage_and_pvtdata_commit_time_bucket{channel="fogchannel",le="+Inf"} 957
+ledger_blockstorage_and_pvtdata_commit_time_sum{channel="fogchannel"} 2.7129556440000004
+ledger_blockstorage_and_pvtdata_commit_time_count{channel="fogchannel"} 957
+# HELP ledger_blockstorage_commit_time Time taken in seconds for committing the block to storage.
+# TYPE ledger_blockstorage_commit_time histogram
+ledger_blockstorage_commit_time_bucket{channel="fogchannel",le="0.005"} 911
+ledger_blockstorage_commit_time_bucket{channel="fogchannel",le="0.01"} 950
+ledger_blockstorage_commit_time_bucket{channel="fogchannel",le="0.015"} 954
+ledger_blockstorage_commit_time_bucket{channel="fogchannel",le="0.05"} 957
+ledger_blockstorage_commit_time_bucket{channel="fogchannel",le="0.1"} 957
+ledger_blockstorage_commit_time_bucket{channel="fogchannel",le="1"} 957
+ledger_blockstorage_commit_time_bucket{channel="fogchannel",le="10"} 957
+ledger_blockstorage_commit_time_bucket{channel="fogchannel",le="+Inf"} 957
+ledger_blockstorage_commit_time_sum{channel="fogchannel"} 1.8103396060000014
+ledger_blockstorage_commit_time_count{channel="fogchannel"} 957
+# HELP ledger_statedb_commit_time Time taken in seconds for committing block changes to state db.
+# TYPE ledger_statedb_commit_time histogram
+ledger_statedb_commit_time_bucket{channel="fogchannel",le="0.005"} 850
+ledger_statedb_commit_time_bucket{channel="fogchannel",le="0.01"} 926
+ledger_statedb_commit_time_bucket{channel="fogchannel",le="0.015"} 947
+ledger_statedb_commit_time_bucket{channel="fogchannel",le="0.05"} 957
+ledger_statedb_commit_time_bucket{channel="fogchannel",le="0.1"} 957
+ledger_statedb_commit_time_bucket{channel="fogchannel",le="1"} 957
+ledger_statedb_commit_time_bucket{channel="fogchannel",le="10"} 957
+ledger_statedb_commit_time_bucket{channel="fogchannel",le="+Inf"} 957
+ledger_statedb_commit_time_sum{channel="fogchannel"} 1.682596964000001
+ledger_statedb_commit_time_count{channel="fogchannel"} 957
+# HELP ledger_transaction_count Number of transactions processed.
+# TYPE ledger_transaction_count counter
+ledger_transaction_count{chaincode="_lifecycle:syscc",channel="fogchannel",transaction_type="ENDORSER_TRANSACTION",validation_code="VALID"} 3
+ledger_transaction_count{chaincode="trust:1.0",channel="fogchannel",transaction_type="ENDORSER_TRANSACTION",validation_code="VALID"} 21492
+ledger_transaction_count{chaincode="unknown",channel="fogchannel",transaction_type="CONFIG",validation_code="VALID"} 1
+# HELP logging_entries_checked Number of log entries checked against the active logging level
+# TYPE logging_entries_checked counter
+logging_entries_checked{level="info"} 110513
+logging_entries_checked{level="warn"} 8
+# HELP logging_entries_written Number of log entries that are written
+# TYPE logging_entries_written counter
+logging_entries_written{level="info"} 110513
+logging_entries_written{level="warn"} 8
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 66.35
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 20000
+# HELP process_network_receive_bytes_total Number of bytes received by the process over the network.
+# TYPE process_network_receive_bytes_total counter
+process_network_receive_bytes_total 5.984422995e+09
+# HELP process_network_transmit_bytes_total Number of bytes sent by the process over the network.
+# TYPE process_network_transmit_bytes_total counter
+process_network_transmit_bytes_total 5.630786462e+09
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 57
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 1.35348224e+08
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79611672885e+09
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 2.119401472e+09
+# HELP process_virtual_memory_max_bytes Maximum amount of virtual memory available in bytes.
+# TYPE process_virtual_memory_max_bytes gauge
+process_virtual_memory_max_bytes 1.8446744073709552e+19
+# HELP promhttp_metric_handler_requests_in_flight Current number of scrapes being served.
+# TYPE promhttp_metric_handler_requests_in_flight gauge
+promhttp_metric_handler_requests_in_flight 1
+# HELP promhttp_metric_handler_requests_total Total number of scrapes by HTTP status code.
+# TYPE promhttp_metric_handler_requests_total counter
+promhttp_metric_handler_requests_total{code="200"} 0
+promhttp_metric_handler_requests_total{code="500"} 0
+promhttp_metric_handler_requests_total{code="503"} 0

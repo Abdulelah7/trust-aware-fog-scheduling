@@ -1,0 +1,10 @@
+bt,phase,ledger_bytes_peer1
+2s,start,166954
+2s,after_record,82906376
+2s,after_trust,83612743
+0.5s,start,123701
+0.5s,after_record,90104594
+0.5s,after_trust,92797023
+0.2s,start,125057
+0.2s,after_record,90606457
+0.2s,after_trust,96752181
