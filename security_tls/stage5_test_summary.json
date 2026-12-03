@@ -1,0 +1,39 @@
+{
+  "classification": "NEW LOCAL SOFTWARE SECURITY TESTS; NOT HISTORICAL OR PHYSICAL TESTBED RESULTS",
+  "protocol_unit_tests": "5 passed",
+  "tls_integration_tests": "2 passed",
+  "tested_controls": [
+    "TLS 1.3 only",
+    "mutual certificate authentication (ECDSA P-256 test certificates)",
+    "cipher suite TLS_AES_128_GCM_SHA256 (asserted in the signed-TLS test)",
+    "server certificate verification",
+    "SHA-512 payload integrity digest",
+    "ECDSA P-256 device signature over the digest, verified against the TLS client certificate",
+    "timestamp freshness",
+    "packet replay rejection",
+    "schema validation",
+    "untrusted client certificate not accepted by application"
+  ],
+  "not_tested": [
+    "production penetration testing",
+    "certificate revocation",
+    "distributed replay cache",
+    "DoS resistance",
+    "traffic analysis",
+    "hardware key storage",
+    "Fabric transaction integration"
+  ],
+  "signature_unit_tests": "4 passed (added 3 December 2026)",
+  "signed_tls_integration_tests": "2 passed (added 3 December 2026)",
+  "total": "13 passed (test_run_2026-12-03.txt)",
+  "attack_cases": [
+    "client certificate from an untrusted authority",
+    "payload modified after the digest was computed",
+    "payload modified and digest recomputed (caught by the signature)",
+    "packet signed with another key",
+    "missing signature",
+    "replayed packet identifier",
+    "stale timestamp",
+    "unexpected packet fields"
+  ]
+}
