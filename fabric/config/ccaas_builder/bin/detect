@@ -1,0 +1,2 @@
+#!/bin/bash
+grep -q '"type"[[:space:]]*:[[:space:]]*"ccaas"' "$2/metadata.json" && exit 0 || exit 1
