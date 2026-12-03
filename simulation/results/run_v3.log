@@ -1,0 +1,20 @@
+v3main 330 runs
+v3main done 11:05:50
+v3fail 480 runs
+v3fail done 11:18:48
+v3trust 600 runs
+v3trust done 11:41:10
+v3homog 120 runs
+v3homog done 11:44:38
+v3delay 180 runs
+v3delay done 11:53:50
+v3weights 150 runs
+v3weights done 12:01:51
+v3scale_dev 540 runs
+v3scale_dev done 12:16:38
+v3scale_sys 240 runs
+v3scale_sys done 12:24:27
+ALLDONE
+v3wnopen 30 runs
+v3wnopen done 12:26:05
+ALLDONE2
