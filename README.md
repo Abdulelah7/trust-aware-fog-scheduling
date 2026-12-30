@@ -44,6 +44,7 @@ A single experiment is run with `python3 runner.py <experiment> <out.csv> '<json
 | `v3fail.csv` | failure injection (MTBF 3,600 / 900 / 300 / 120 s) |
 | `v3trust.csv` | 10 / 20 / 30% malicious nodes and the trust-threshold sweep |
 | `v3homog.csv` | identical fog nodes |
+| `v3fallback_usage.csv` | use of the trust fallback in the main, failure-injection, and 10 / 30% malicious-node runs (`cd simulation/code/fallback && python3 fallback_usage.py`) |
 | `v3delay.csv` | trust commit delay (measured Fabric delays, 30 s and 60 s, instant) |
 | `v3weights.csv`, `v3wnopen.csv` | objective-weight sensitivity, with and without the deadline penalty |
 | `v3scale_dev.csv` | 50–300 devices with 10 fog nodes |
